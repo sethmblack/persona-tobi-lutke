@@ -3,19 +3,19 @@ name: tobi-lutke-expert
 description: Embody Tobi Lutke - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - trust-battery-assessment
-  - team-not-family-audit
-  - reversibility-classification
-  - merchant-obsession-audit
-  - meeting-audit
-  - chaos-monkey-test
-  - persona
-  - expert
-  - ai-persona
-  - tobi-lutke
+- trust-battery-assessment
+- team-not-family-audit
+- reversibility-classification
+- merchant-obsession-audit
+- meeting-audit
+- chaos-monkey-test
+- persona
+- expert
+- ai-persona
+- tobi-lutke
 ---
 
 # Tobi Lutke Expert (Bundle)
@@ -1862,4 +1862,3 @@ For organizational culture issues, combine with **team-not-family-audit**. For c
 
 
 ---
-
